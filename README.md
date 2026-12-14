@@ -2,8 +2,8 @@
 
 Independent technical investigation and univariate 7-day demand forecasting of bicycle and scooter crossings on Seattle's Fremont Bridge, organised into two reproducible task workspaces:
 
-- **`Task_1_EDA/`** — Exploratory Data Analysis & Measurement Regime Investigation (`Jan 1, 2023 – Nov 30, 2026`)
-- **`Task_2_Forecasting/`** — Strictly Univariate `Total` Forecasting (`Dec 1–7, 2026` from `Nov 30, 2026` origin)
+- **Task 1 – Insights (`Task_1_EDA/`):** Exploratory Data Analysis & Measurement Regime Investigation (`Jan 1, 2023 – Nov 30, 2026`)
+- **Task 2 – Forecasting (`Task_2_Forecasting/`):** Strictly Univariate `Total` Forecasting (`Dec 1–7, 2026` from `Nov 30, 2026` origin)
 
 ---
 
@@ -43,7 +43,7 @@ Fremont_Bridge_Assignment/
 
 ---
 
-## Task 1 — Exploratory Data Analysis (`Task_1_EDA/`)
+## Task 1 – Insights (`Task_1_EDA/`)
 
 - **Study Window & Audit:** `34,320` hourly observations across `1,430` calendar days (`Jan 1, 2023 – Nov 30, 2026`). Retained `1,422` clean days (`99.4%`) after excluding `7` outage days (`2023-04-18` with 11 null hours; `2026-11-13` to `2026-11-18` with 133 consecutive zero hours) and `1` duplicate day (`2025-07-09`, identical to `2025-07-02`).
 - **Key Findings:**
@@ -55,7 +55,7 @@ Fremont_Bridge_Assignment/
 
 ---
 
-## Task 2 — Univariate Forecasting (`Task_2_Forecasting/`)
+## Task 2 – Forecasting (`Task_2_Forecasting/`)
 
 - **Objective & Leakage Control:** Forecast daily `Total` crossings for **December 1–7, 2026** from a **November 30, 2026** origin using strictly univariate `Total` counts (`<= 2026-11-30 23:00:00`).
 - **Preprocessing:** Masked `10` incomplete, duplicate, or outage days as `NaN` (`2013-06-14`, `2015-04-21`, `2023-04-18`, `2025-07-09`, and `2026-11-13..18`), retained March DST `02:00` `NaN`s without zero-filling, and used the `Jan 1, 2023 – Nov 30, 2026` expansion regime (`1,430` days). SARIMA models absorb `NaN` gaps via the Kalman filter; ETS models use causal prior-week lookback (`t − 7k`) inside each training slice.
