@@ -1,0 +1,246 @@
+{
+  "autocorrs": {
+    "lag_1": 0.768,
+    "lag_2": 0.546,
+    "lag_3": 0.411,
+    "lag_7": 0.759,
+    "lag_14": 0.746
+  },
+  "regimes": [
+    {
+      "regime": "R1",
+      "n_days": 911,
+      "mean_total": 2568.7,
+      "east_share_pct": 37.37,
+      "east_share_ci_lo": 37.12,
+      "east_share_ci_hi": 37.62,
+      "east_share_sd_pp": 4.84,
+      "east_share_iqr_pp": 8.39,
+      "wknd_east_share_pct": 43.69,
+      "wd_08_west_pct": 64.2,
+      "wd_17_east_pct": 25.9,
+      "overnight_01_04_east_mean": 1.76,
+      "overnight_01_04_east_zero_pct": 27.6,
+      "overnight_01_04_west_mean": 2.65
+    },
+    {
+      "regime": "R2",
+      "n_days": 199,
+      "mean_total": 2765.0,
+      "east_share_pct": 71.25,
+      "east_share_ci_lo": 70.4,
+      "east_share_ci_hi": 72.05,
+      "east_share_sd_pp": 4.87,
+      "east_share_iqr_pp": 7.58,
+      "wknd_east_share_pct": 77.48,
+      "wd_08_west_pct": 44.0,
+      "wd_17_east_pct": 78.8,
+      "overnight_01_04_east_mean": 4.4,
+      "overnight_01_04_east_zero_pct": 17.5,
+      "overnight_01_04_west_mean": 3.44
+    },
+    {
+      "regime": "R3",
+      "n_days": 312,
+      "mean_total": 3689.3,
+      "east_share_pct": 57.65,
+      "east_share_ci_lo": 56.9,
+      "east_share_ci_hi": 58.53,
+      "east_share_sd_pp": 3.63,
+      "east_share_iqr_pp": 3.08,
+      "wknd_east_share_pct": 59.74,
+      "wd_08_west_pct": 75.2,
+      "wd_17_east_pct": 75.6,
+      "overnight_01_04_east_mean": 15.69,
+      "overnight_01_04_east_zero_pct": 0.0,
+      "overnight_01_04_west_mean": 3.83
+    }
+  ],
+  "hybrid": [
+    {
+      "year": 2023,
+      "tue_thu_mean": 3080.6,
+      "mon_mean": 2208.4,
+      "mon_gap_pct": -28.3,
+      "mon_ci_lo": -32.6,
+      "mon_ci_hi": -24.1,
+      "fri_mean": 2394.3,
+      "fri_gap_pct": -22.3,
+      "fri_ci_lo": -27.8,
+      "fri_ci_hi": -17.1,
+      "twt_to_monfri_ratio": 1.339
+    },
+    {
+      "year": 2024,
+      "tue_thu_mean": 3116.2,
+      "mon_mean": 2431.2,
+      "mon_gap_pct": -22.0,
+      "mon_ci_lo": -27.4,
+      "mon_ci_hi": -16.4,
+      "fri_mean": 2417.7,
+      "fri_gap_pct": -22.4,
+      "fri_ci_lo": -27.3,
+      "fri_ci_hi": -17.7,
+      "twt_to_monfri_ratio": 1.285
+    },
+    {
+      "year": 2025,
+      "tue_thu_mean": 3386.9,
+      "mon_mean": 2874.9,
+      "mon_gap_pct": -15.1,
+      "mon_ci_lo": -19.7,
+      "mon_ci_hi": -10.5,
+      "fri_mean": 2666.2,
+      "fri_gap_pct": -21.3,
+      "fri_ci_lo": -26.7,
+      "fri_ci_hi": -15.7,
+      "twt_to_monfri_ratio": 1.222
+    },
+    {
+      "year": 2026,
+      "tue_thu_mean": 4226.3,
+      "mon_mean": 3765.9,
+      "mon_gap_pct": -10.9,
+      "mon_ci_lo": -17.4,
+      "mon_ci_hi": -4.8,
+      "fri_mean": 3415.0,
+      "fri_gap_pct": -19.2,
+      "fri_ci_lo": -24.8,
+      "fri_ci_hi": -13.2,
+      "twt_to_monfri_ratio": 1.177
+    }
+  ],
+  "seasonality": [
+    {
+      "day_type": "Weekday",
+      "summer_mean": 4292.4,
+      "winter_mean": 1927.3,
+      "summer_winter_ratio": 2.227,
+      "ci_lo": 2.026,
+      "ci_hi": 2.458
+    },
+    {
+      "day_type": "Weekend (Sat+Sun)",
+      "summer_mean": 2990.2,
+      "winter_mean": 1044.2,
+      "summer_winter_ratio": 2.864,
+      "ci_lo": 2.541,
+      "ci_hi": 3.233
+    },
+    {
+      "day_type": "Saturday",
+      "summer_mean": 3129.2,
+      "winter_mean": 1132.1,
+      "summer_winter_ratio": 2.764,
+      "ci_lo": 2.374,
+      "ci_hi": 3.235
+    },
+    {
+      "day_type": "Sunday",
+      "summer_mean": 2851.2,
+      "winter_mean": 958.1,
+      "summer_winter_ratio": 2.976,
+      "ci_lo": 2.633,
+      "ci_hi": 3.38
+    }
+  ],
+  "yoy": [
+    {
+      "window": "Feb-Jun",
+      "year": 2023,
+      "n_days": 149,
+      "total_mean": 2462.8,
+      "total_ci_lo": 2091.0,
+      "total_ci_hi": 2836.4,
+      "daytime_mean": 2439.3,
+      "overnight_mean": 23.5
+    },
+    {
+      "window": "Feb-Jun",
+      "year": 2024,
+      "n_days": 151,
+      "total_mean": 2578.2,
+      "total_ci_lo": 2311.9,
+      "total_ci_hi": 2836.6,
+      "daytime_mean": 2554.5,
+      "overnight_mean": 23.7
+    },
+    {
+      "window": "Feb-Jun",
+      "year": 2025,
+      "n_days": 150,
+      "total_mean": 2969.2,
+      "total_ci_lo": 2544.2,
+      "total_ci_hi": 3389.4,
+      "daytime_mean": 2942.1,
+      "overnight_mean": 27.1
+    },
+    {
+      "window": "Feb-Jun",
+      "year": 2026,
+      "n_days": 150,
+      "total_mean": 3480.1,
+      "total_ci_lo": 3077.3,
+      "total_ci_hi": 3854.4,
+      "daytime_mean": 3385.3,
+      "overnight_mean": 94.9
+    },
+    {
+      "window": "Jul-Nov",
+      "year": 2023,
+      "n_days": 153,
+      "total_mean": 2926.9,
+      "total_ci_lo": 2624.2,
+      "total_ci_hi": 3208.5,
+      "daytime_mean": 2892.7,
+      "overnight_mean": 34.2
+    },
+    {
+      "window": "Jul-Nov",
+      "year": 2024,
+      "n_days": 153,
+      "total_mean": 2991.1,
+      "total_ci_lo": 2679.8,
+      "total_ci_hi": 3294.0,
+      "daytime_mean": 2957.6,
+      "overnight_mean": 33.5
+    },
+    {
+      "window": "Jul-Nov",
+      "year": 2025,
+      "n_days": 152,
+      "total_mean": 3106.7,
+      "total_ci_lo": 2800.4,
+      "total_ci_hi": 3407.2,
+      "daytime_mean": 3053.4,
+      "overnight_mean": 53.3
+    },
+    {
+      "window": "Jul-Nov",
+      "year": 2026,
+      "n_days": 147,
+      "total_mean": 4034.2,
+      "total_ci_lo": 3657.3,
+      "total_ci_hi": 4368.1,
+      "daytime_mean": 3912.3,
+      "overnight_mean": 121.9
+    }
+  ],
+  "ratios": {
+    "wd_wknd": 1.5396382917632283,
+    "wd_wknd_ci": [
+      1.4877610273155328,
+      1.5968115716156503
+    ],
+    "sat_sun": 1.1370118142936068,
+    "sat_sun_ci": [
+      1.0844639536401937,
+      1.1923535451956226
+    ],
+    "seas_diff": 0.6365948912471233,
+    "seas_diff_ci": [
+      0.3757702113966964,
+      0.922852194916978
+    ]
+  }
+}

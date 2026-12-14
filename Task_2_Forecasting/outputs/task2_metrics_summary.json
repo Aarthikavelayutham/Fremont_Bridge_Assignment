@@ -1,0 +1,168 @@
+{
+  "n_total_hourly": 124139,
+  "n_grid_hourly": 124128,
+  "n_calendar_days": 5172,
+  "n_modeling_days": 1430,
+  "n_flagged_total": 10,
+  "n_origins": 94,
+  "n_forecast_days_eval": 658,
+  "acf": {
+    "1": 0.767,
+    "7": 0.755,
+    "14": 0.738,
+    "21": 0.714,
+    "365": 0.426
+  },
+  "model_comparison": [
+    {
+      "Model": "Seasonal Naive",
+      "MAE": 722.1,
+      "RMSE": 982.7,
+      "MAE_vs_Naive_pct": 0.0,
+      "RMSE_vs_Naive_pct": 0.0,
+      "Win_Windows_pct": null,
+      "Q1_MAE": 734.3,
+      "Q2_MAE": 980.2,
+      "Q3_MAE": 527.0,
+      "Q4_MAE": 591.9
+    },
+    {
+      "Model": "ETS(A,N,A)",
+      "MAE": 598.2,
+      "RMSE": 770.7,
+      "MAE_vs_Naive_pct": -17.2,
+      "RMSE_vs_Naive_pct": -21.6,
+      "Win_Windows_pct": 75.5,
+      "Q1_MAE": 578.6,
+      "Q2_MAE": 770.0,
+      "Q3_MAE": 492.4,
+      "Q4_MAE": 519.3
+    },
+    {
+      "Model": "ETS(A,Ad,A)",
+      "MAE": 599.1,
+      "RMSE": 770.9,
+      "MAE_vs_Naive_pct": -17.0,
+      "RMSE_vs_Naive_pct": -21.6,
+      "Win_Windows_pct": 74.5,
+      "Q1_MAE": 578.8,
+      "Q2_MAE": 769.8,
+      "Q3_MAE": 495.9,
+      "Q4_MAE": 519.5
+    },
+    {
+      "Model": "SARIMA(0,1,1)(0,1,1)[7]",
+      "MAE": 602.4,
+      "RMSE": 773.0,
+      "MAE_vs_Naive_pct": -16.6,
+      "RMSE_vs_Naive_pct": -21.3,
+      "Win_Windows_pct": 74.5,
+      "Q1_MAE": 581.7,
+      "Q2_MAE": 766.4,
+      "Q3_MAE": 498.3,
+      "Q4_MAE": 534.2
+    },
+    {
+      "Model": "SARIMA(1,1,1)(1,1,1)[7]",
+      "MAE": 583.7,
+      "RMSE": 765.3,
+      "MAE_vs_Naive_pct": -19.2,
+      "RMSE_vs_Naive_pct": -22.1,
+      "Win_Windows_pct": 76.6,
+      "Q1_MAE": 596.9,
+      "Q2_MAE": 761.8,
+      "Q3_MAE": 446.5,
+      "Q4_MAE": 490.3
+    }
+  ],
+  "sarima_cov80_pct": 76.3,
+  "sarima_cov95_pct": 92.9,
+  "ljung_box": {
+    "lag7_p": 0.951,
+    "lag14_p": 0.763
+  },
+  "jb_p": 3.642635421179181e-47,
+  "resid_skew": -0.497,
+  "winter_resid_sd": 519.6,
+  "summer_resid_sd": 606.6,
+  "sarima_aic": 22230.2,
+  "sarima_params": {
+    "ar.L1": 0.3758,
+    "ma.L1": -0.8958,
+    "ar.S.L7": 0.0189,
+    "ma.S.L7": -0.9727,
+    "sigma2": 385427.0897
+  },
+  "dec_forecast_table": [
+    {
+      "Date": "2026-12-01",
+      "Weekday": "Tue",
+      "Baseline_Date": "2026-11-24",
+      "Seasonal_Naive_Forecast": 2417,
+      "SARIMA_Forecast": 2586,
+      "SARIMA_80_Lower": 1789,
+      "SARIMA_80_Upper": 3383,
+      "ETS_Reference": 2488
+    },
+    {
+      "Date": "2026-12-02",
+      "Weekday": "Wed",
+      "Baseline_Date": "2026-11-25",
+      "Seasonal_Naive_Forecast": 1577,
+      "SARIMA_Forecast": 2606,
+      "SARIMA_80_Lower": 1722,
+      "SARIMA_80_Upper": 3491,
+      "ETS_Reference": 2427
+    },
+    {
+      "Date": "2026-12-03",
+      "Weekday": "Thu",
+      "Baseline_Date": "2026-11-26",
+      "Seasonal_Naive_Forecast": 765,
+      "SARIMA_Forecast": 2541,
+      "SARIMA_80_Lower": 1629,
+      "SARIMA_80_Upper": 3453,
+      "ETS_Reference": 2323
+    },
+    {
+      "Date": "2026-12-04",
+      "Weekday": "Fri",
+      "Baseline_Date": "2026-11-27",
+      "Seasonal_Naive_Forecast": 1047,
+      "SARIMA_Forecast": 1831,
+      "SARIMA_80_Lower": 903,
+      "SARIMA_80_Upper": 2759,
+      "ETS_Reference": 1611
+    },
+    {
+      "Date": "2026-12-05",
+      "Weekday": "Sat",
+      "Baseline_Date": "2026-11-28",
+      "Seasonal_Naive_Forecast": 1987,
+      "SARIMA_Forecast": 1327,
+      "SARIMA_80_Lower": 387,
+      "SARIMA_80_Upper": 2267,
+      "ETS_Reference": 1116
+    },
+    {
+      "Date": "2026-12-06",
+      "Weekday": "Sun",
+      "Baseline_Date": "2026-11-29",
+      "Seasonal_Naive_Forecast": 1202,
+      "SARIMA_Forecast": 998,
+      "SARIMA_80_Lower": 48,
+      "SARIMA_80_Upper": 1948,
+      "ETS_Reference": 836
+    },
+    {
+      "Date": "2026-12-07",
+      "Weekday": "Mon",
+      "Baseline_Date": "2026-11-30",
+      "Seasonal_Naive_Forecast": 1777,
+      "SARIMA_Forecast": 2173,
+      "SARIMA_80_Lower": 1213,
+      "SARIMA_80_Upper": 3133,
+      "ETS_Reference": 1959
+    }
+  ]
+}
